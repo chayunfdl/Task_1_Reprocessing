@@ -16,6 +16,8 @@ Mata Kuliah: Pengolahan Data Multimedia
 ---
 
 ## 📂 Struktur Folder
+
+```bash
 Task_1_Reprocessing/
 ├─ data/
 │ ├─ raw/ # input awal (papers.bib / papers.csv)
@@ -33,30 +35,31 @@ Task_1_Reprocessing/
 │ ├─ yaml2config.py # generator config
 │ └─ csv2ris_clean.py # konversi CSV → RIS
 └─ pipeline.py
+```
 
 ---
 
 ## ⚡ Cara Menjalankan
 
 ### 🔧 1. Buat config dari YAML
-```console
-$ python tools/yaml2config.py config/domain_and_synonyms.yaml
+```bash
+python tools/yaml2config.py config/domain_and_synonyms.yaml
 ```
 ### 📂 2. Konversi .bib → .csv
-```console
-$ python pipeline.py bib2csv --bib data/raw/papers.bib --csv data/raw/papers.csv
+```bash
+python pipeline.py bib2csv --bib data/raw/papers.bib --csv data/raw/papers.csv
 ```
 ### 🧹 3. Preprocessing teks
-```console
-$ python pipeline.py preprocess --input data/raw/papers.csv --outdir data --use_spacy_lemma
+```bash
+python pipeline.py preprocess --input data/raw/papers.csv --outdir data --use_spacy_lemma
 ```
 ### 📤 4. Ekspor untuk VOSviewer
-```console
-$ python pipeline.py export-vosviewer --outdir data
+```bash
+python pipeline.py export-vosviewer --outdir data
 ```
 ### 🗂️ 5. convert ke RIS
-```console
-$ python tools/csv2ris_clean.py
+```bash
+python tools/csv2ris_clean.py
 ```
 
 ---
