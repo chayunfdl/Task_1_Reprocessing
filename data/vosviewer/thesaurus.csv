@@ -1,0 +1,168 @@
+label;replace_by
+analyse;analyze
+analysing;analyzing
+anonymisation;anonymization
+auc;area under curve
+roc auc;area under curve
+a.i.;artificial intelligence
+ai;artificial intelligence
+attention mechanism;attention
+cross-attention;attention
+self-attention;attention
+retention;audience retention
+behaviour;behavior
+behaviours;behavior
+burst;burstiness
+colour;color
+colours;color
+comment;comments
+creator;content creator
+creators;content creator
+streamer;content creator
+streamers;content creator
+asmr;content genre
+dance;content genre
+gaming;content genre
+music;content genre
+conversion rate;conversion
+d.l.;deep learning
+dl;deep learning
+de noise;denoise
+de-noise;denoise
+information diffusion;diffusion
+propagation;diffusion
+spread;diffusion
+echo-chamber;echo chamber
+emotion;emotion analysis
+emotions;emotion analysis
+f1;f1 score
+fan;fans
+few-shot;few-shot learning
+fine tuned;fine-tuning
+finetune;fine-tuning
+follower;followers
+coin;gift coins
+coins;gift coins
+gat;graph attention network
+gatv2;graph attention network
+graph attention;graph attention network
+gcn;graph convolutional network
+graph convolution;graph convolutional network
+gnn;graph neural network
+graph neural networks;graph neural network
+graph-sage;graph sage
+graphsage;graph sage
+heterogeneous graph;heterogeneous information network
+hin;heterogeneous information network
+buying coins;in-app purchase
+purchase;in-app purchase
+purchases;in-app purchase
+icl;in-context learning
+cascade;information cascade
+cascades;information cascade
+kg;knowledge graph
+llms;llm
+large language model;llm 
+large language models;llm
+large-language-model;llm
+large language model application;llm
+gpt;transformer
+gpt-3;transformer
+gpt-4;transformer
+like;likes
+live;live streaming
+live-stream;live streaming
+livestream;live streaming
+m.l.;machine learning
+ml;machine learning
+mae;mean absolute error
+mape;mean absolute percentage error
+monetisation;monetization
+monetize;monetization
+lnlp;natural language processing
+nlp;natural language processing
+deepwalk;network embedding
+network representation learning;network embedding
+node2vec;network embedding
+n-gram;ngram
+ngrams;ngram
+normalization;normalisation
+optimisation;optimization
+organisation;organization
+payer;paying user
+payers;paying user
+whale;paying user
+whales;paying user
+personalization;personalisation
+personalise;personalize
+personalised;personalized
+post processing;postprocessing
+post-processing;postprocessing
+pre processing;preprocessing
+pre-processing;preprocessing
+prompt;prompt engineering
+prompting;prompt engineering
+rlhf;reinforcement learning from human feedback
+rmse;root mean squared error
+sentiment;sentiment analysis
+share;shares
+spatio temporal;spatiotemporal
+spatio-temporal;spatiotemporal
+earnings;streamer revenue
+income;streamer revenue
+revenue;streamer revenue
+sft;supervised fine-tuning
+hashtag;tag
+hashtags;tag
+dynamic graph;temporal graph
+evolving graph;temporal graph
+temporal graphs;temporal graph
+text categorization;text classification
+embedding;text embedding
+embeddings;text embedding
+sentence-embedding;text embedding
+vector embedding;text embedding
+word-embedding;text embedding
+douyin;tiktok platform
+tick tock;tiktok platform
+tiktok;tiktok platform
+precision@k;top-k precision
+recall@k;top-k recall
+lda;topic modeling
+topic;topic modeling
+topic modelling;topic modeling
+topics;topic modeling
+hate speech;toxic content
+toxicity;toxic content
+bert;transformer model
+gpt;transformer model
+gpt-3;transformer model
+gpt-4;transformer model
+llama;transformer model
+mistral;transformer model
+roberta;transformer model
+t5;transformer model
+transformer;transformer model
+transformers;transformer model
+trend;trending
+trends;trending
+nudity;unsafe content
+engagement;user engagement
+spend;user spending
+spending;user spending
+caption;video caption
+captions;video caption
+audience;viewers
+viewer;viewers
+view;views
+virality;viral
+donation;virtual gift
+donations;virtual gift
+gift;virtual gift
+gifting;virtual gift
+gifts;virtual gift
+tip;virtual gift
+tipping;virtual gift
+tips;virtual gift
+virtual gifts;virtual gift
+zero-shot;zero-shot learning

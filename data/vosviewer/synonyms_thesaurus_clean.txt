@@ -1,0 +1,157 @@
+label;replace by
+a.i.;ai
+m.l.;ml
+machine learning;ml
+d.l.;dl
+deep learning;dl
+lnlp;nlp
+natural language processing;nlp
+llms;llm
+large language model;llm 
+large language models;llm
+large-language-model;llm
+large language model application;llm
+gpt;transformer
+gpt-3;transformer
+gpt-4;transformer
+bert;transformer
+roberta;transformer
+t5;transformer
+llama;transformer
+mistral;transformer
+transformers;transformer
+embeddings;embedding
+vector embedding;embedding
+word-embedding;embedding
+sentence-embedding;embedding
+prompt;prompt_engineering
+prompting;prompt_engineering
+prompt engineering;prompt_engineering
+in-context learning;icl
+fine-tuning;finetune
+fine tuned;finetune
+zero-shot;zero_shot
+zero-shot learning;zero_shot
+few-shot;few_shot
+few-shot learning;few_shot
+knowledge graph;kg
+graph neural networks;gnn
+gatv2;gat
+graph attention;gat
+graph convolution;gcn
+graph convolutional network;gcn
+graph-sage;graphsage
+heterogeneous graph;hin
+heterogeneous information network;hin
+node2vec;network_embedding
+deepwalk;network_embedding
+network representation learning;network_embedding
+attention mechanism;attention
+self-attention;attention
+cross-attention;attention
+spatio-temporal;spatiotemporal
+spatio temporal;spatiotemporal
+dynamic graph;temporal_graph
+evolving graph;temporal_graph
+temporal graphs;temporal_graph
+tick tock;tiktok
+douyin;tiktok
+live;live_streaming
+live-stream;live_streaming
+livestream;live_streaming
+live streaming;live_streaming
+streamer;creator
+streamers;creator
+creators;creator
+audience;viewers
+viewer;viewers
+follower;followers
+fan;fans
+hashtag;tag
+hashtags;tag
+caption;video_caption
+captions;video_caption
+comment;comments
+share;shares
+like;likes
+view;views
+watch time;watch_time
+retention;audience_retention
+audience retention;audience_retention
+engagement;user_engagement
+user engagement;user_engagement
+conversion rate;conversion
+monetise;monetization
+monetisation;monetization
+gift giving;gift
+gifts;gift
+gifting;gift
+virtual gifts;gift
+donation;gift
+donations;gift
+tip;gift
+tips;gift
+tipping;gift
+coin;gift
+coins;gift
+income;revenue
+earnings;revenue
+purchase;in_app_purchase
+purchases;in_app_purchase
+buying coins;in_app_purchase
+spend;user_spending
+spending;user_spending
+payer;paying_user
+payers;paying_user
+whale;paying_user
+whales;paying_user
+virality;viral
+propagation;diffusion
+spread;diffusion
+cascade;information_cascade
+cascades;information_cascade
+information diffusion;diffusion
+trend;trending
+trends;trending
+burst;burstiness
+echo chamber;echo_chamber
+echo-chamber;echo_chamber
+sentiment analysis;sentiment
+emotions;emotion
+topic;topic_modeling
+topics;topic_modeling
+topic modelling;topic_modeling
+lda;topic_modeling
+n-gram;ngram
+ngrams;ngram
+text classification;text_classification
+text categorization;text_classification
+toxicity;toxic_content
+hate speech;toxic_content
+nudity;unsafe_content
+asmr;content_genre
+dance;content_genre
+gaming;content_genre
+music;content_genre
+roc auc;auc
+precision@k;precision_at_k
+recall@k;recall_at_k
+pre-processing;preprocess
+pre processing;preprocess
+post-processing;postprocess
+post processing;postprocess
+normalisation;normalization
+de-noise;denoise
+de noise;denoise
+anonymisation;anonymization
+behaviour;behavior
+behaviours;behavior
+personalization;personalisation
+personalise;personalize
+personalised;personalized
+optimisation;optimization
+organisation;organization
+analyse;analyze
+analysing;analyzing
+colour;color
+colours;color

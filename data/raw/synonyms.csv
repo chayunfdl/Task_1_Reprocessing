@@ -1,0 +1,197 @@
+label;replace_by
+ai;artificial intelligence
+a.i.;artificial intelligence
+ml;machine learning
+m.l.;machine learning
+dl;deep learning
+d.l.;deep learning
+nlp;natural language processing
+lnlp;natural language processing
+llms;llm
+large-language-model;llm
+large language model application;llm
+large language models;llm
+large language model;llm
+transformer;transformer model
+transformers;transformer model
+bert;transformer model
+gpt;transformer model
+gpt-3;transformer model
+gpt-4;transformer model
+roberta;transformer model
+t5;transformer model
+llama;transformer model
+mistral;transformer model
+embedding;text embedding
+embeddings;text embedding
+vector embedding;text embedding
+word-embedding;text embedding
+sentence-embedding;text embedding
+prompt;prompt engineering
+prompting;prompt engineering
+in-context learning;in-context learning
+icl;in-context learning
+rlhf;reinforcement learning from human feedback
+sft;supervised fine-tuning
+finetune;fine-tuning
+fine-tuning;fine-tuning
+fine tuned;fine-tuning
+zero-shot;zero-shot learning
+few-shot;few-shot learning
+knowledge graph;knowledge graph
+kg;knowledge graph
+gat;graph attention network
+gatv2;graph attention network
+graph attention;graph attention network
+gnn;graph neural network
+graph neural networks;graph neural network
+gcn;graph convolutional network
+graph convolution;graph convolutional network
+graph-sage;graph sage
+graphsage;graph sage
+heterogeneous graph;heterogeneous information network
+hin;heterogeneous information network
+node2vec;network embedding
+deepwalk;network embedding
+network representation learning;network embedding
+attention mechanism;attention
+self-attention;attention
+cross-attention;attention
+spatial attention;spatial attention
+temporal attention;temporal attention
+spatio-temporal;spatiotemporal
+spatio temporal;spatiotemporal
+dynamic graph;temporal graph
+evolving graph;temporal graph
+temporal graphs;temporal graph
+tiktok;tiktok platform
+tick tock;tiktok platform
+douyin;tiktok platform
+live;live streaming
+live-stream;live streaming
+livestream;live streaming
+live streaming;live streaming
+streamer;content creator
+streamers;content creator
+creator;content creator
+creators;content creator
+audience;viewers
+viewer;viewers
+viewers;viewers
+follower;followers
+followers;followers
+fan;fans
+fans;fans
+hashtag;tag
+hashtags;tag
+caption;video caption
+captions;video caption
+comment;comments
+comments;comments
+share;shares
+shares;shares
+like;likes
+likes;likes
+view;views
+views;views
+watch time;watch time
+retention;audience retention
+audience retention;audience retention
+engagement;user engagement
+user engagement;user engagement
+conversion;conversion
+conversion rate;conversion
+monetize;monetization
+monetisation;monetization
+monetization;monetization
+gift giving;gift
+gifts;gift
+gifting;gift
+virtual gifts;gift
+donation;gift
+donations;gift
+tip;gift
+tips;gift
+tipping;gift
+donation;gift
+donations;gift
+coin;gift
+coins;gift
+revenue;streamer revenue
+income;streamer revenue
+earnings;streamer revenue
+purchase;in-app purchase
+purchases;in-app purchase
+buying coins;in-app purchase
+spend;user spending
+spending;user spending
+payer;paying user
+payers;paying user
+whale;paying user
+whales;paying user
+virality;viral
+viral;viral
+propagation;diffusion
+diffusion;diffusion
+spread;diffusion
+cascade;information cascade
+cascades;information cascade
+information diffusion;diffusion
+trend;trending
+trends;trending
+trending;trending
+burst;burstiness
+burstiness;burstiness
+echo chamber;echo chamber
+echo-chamber;echo chamber
+sentiment;sentiment analysis
+sentiment analysis;sentiment analysis
+emotion;emotion analysis
+emotions;emotion analysis
+topic;topic modeling
+topics;topic modeling
+topic modelling;topic modeling
+lda;topic modeling
+n-gram;ngram
+ngrams;ngram
+ngram;ngram
+text classification;text classification
+text categorization;text classification
+toxicity;toxic content
+hate speech;toxic content
+nudity;unsafe content
+asmr;content genre
+dance;content genre
+gaming;content genre
+music;content genre
+auc;area under curve
+roc auc;area under curve
+rmse;root mean squared error
+mae;mean absolute error
+mape;mean absolute percentage error
+precision@k;top-k precision
+recall@k;top-k recall
+f1;f1 score
+accuracy;accuracy
+correlation;correlation
+pre-processing;preprocessing
+pre processing;preprocessing
+post-processing;postprocessing
+post processing;postprocessing
+normalization;normalisation
+normalisation;normalisation
+de-noise;denoise
+de noise;denoise
+anonymisation;anonymization
+anonymization;anonymization
+behaviour;behavior
+behaviours;behavior
+personalization;personalisation
+personalise;personalize
+personalised;personalized
+optimisation;optimization
+organisation;organization
+analyse;analyze
+analysing;analyzing
+colour;color
+colours;color

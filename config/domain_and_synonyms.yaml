@@ -1,0 +1,246 @@
+domain_stopwords:
+  - analysis
+  - result
+  - results
+  - conclusion
+  - study
+  - giving
+  - studies
+  - paper
+  - dataset
+  - method
+  - methods
+  - approach
+  - models
+  - framework
+  - research
+  - based
+  - using
+  - data
+  - effect
+  - impact
+  - algorithm
+  - experiments
+  - experimental
+  - proposed
+
+synonyms:
+  # --- LLM / NLP core ---
+  ai: artificial intelligence
+  a.i.: artificial intelligence
+  ml: machine learning
+  m.l.: machine learning
+  machine learning: ml
+  dl: deep learning
+  d.l.: deep learning
+  deep learning: dl
+  nlp: natural language processing
+  lnlp: natural language processing
+  natural language processing: nlp
+  llms: llm
+  large language model: llm
+  large language models: llm
+  large-language-model: llm
+  large language model application: llm
+  gpt: transformer
+  gpt-3: transformer
+  gpt-4: transformer 
+  bert: transformer
+  roberta: transformer
+  t5: transformer
+  llama: transformer
+  mistral: transformer
+  transformer: transformer
+  transformers: transformer
+  embedding: embedding
+  embeddings: embedding
+  vector embedding: embedding
+  word-embedding: embedding
+  sentence-embedding: embedding
+  prompt: prompt_engineering
+  prompting: prompt_engineering
+  prompt engineering: prompt_engineering
+  in-context learning: icl
+  icl: icl
+  rlhf: rlhf
+  sft: sft
+  finetune: finetune
+  fine-tuning: finetune
+  fine tuned: finetune
+  zero-shot: zero_shot
+  zero-shot learning: zero_shot
+  few-shot: few_shot
+  few-shot learning: few_shot
+  knowledge graph: kg
+  kg: kg
+
+  # --- Graph / Attention / GNN ---
+  gnn: gnn
+  graph neural networks: gnn
+  gat: gat
+  gatv2: gat
+  graph attention: gat
+  gcn: gcn
+  graph convolution: gcn
+  graph convolutional network: gcn
+  graph-sage: graphsage
+  graphsage: graphsage
+  heterogeneous graph: hin
+  heterogeneous information network: hin
+  hin: hin
+  node2vec: network_embedding
+  deepwalk: network_embedding
+  network representation learning: network_embedding
+  attention mechanism: attention
+  self-attention: attention
+  cross-attention: attention
+  spatio-temporal: spatiotemporal
+  spatio temporal: spatiotemporal
+  dynamic graph: temporal_graph
+  evolving graph: temporal_graph
+  temporal graphs: temporal_graph
+
+  # --- TikTok / streaming / audience ---
+  tiktok: tiktok
+  tick tock: tiktok
+  douyin: tiktok
+  live: live_streaming
+  live-stream: live_streaming
+  livestream: live_streaming
+  live streaming: live_streaming
+  streamer: creator
+  streamers: creator
+  creator: creator
+  creators: creator
+  audience: viewers
+  viewer: viewers
+  viewers: viewers
+  follower: followers
+  followers: followers
+  fan: fans
+  fans: fans
+  hashtag: tag
+  hashtags: tag
+  caption: video_caption
+  captions: video_caption
+  comment: comments
+  comments: comments
+  share: shares
+  shares: shares
+  like: likes
+  likes: likes
+  view: views
+  views: views
+  watch time: watch_time
+  retention: audience_retention
+  audience retention: audience_retention
+  engagement: user_engagement
+  user engagement: user_engagement
+  conversion: conversion
+  conversion rate: conversion
+  monetise: monetization
+  monetisation: monetization
+  monetization: monetization
+
+  # --- Gift / tipping / revenue ---
+  gift giving: gift
+  gifts: gift
+  gifting: gift
+  virtual gifts: gift
+  donation: gift
+  donations: gift
+  tip: gift
+  tips: gift
+  tipping: gift
+  donation: gift
+  donations: gift
+  coin: gift
+  coins: gift
+  revenue: revenue
+  income: revenue
+  earnings: revenue
+  purchase: in_app_purchase
+  purchases: in_app_purchase
+  buying coins: in_app_purchase
+  spend: user_spending
+  spending: user_spending
+  payer: paying_user
+  payers: paying_user
+  whale: paying_user
+  whales: paying_user
+
+  # --- Virality / diffusion ---
+  virality: viral
+  viral: viral
+  propagation: diffusion
+  diffusion: diffusion
+  spread: diffusion
+  cascade: information_cascade
+  cascades: information_cascade
+  information diffusion: diffusion
+  trend: trending
+  trends: trending
+  trending: trending
+  burst: burstiness
+  burstiness: burstiness
+  echo chamber: echo_chamber
+  echo-chamber: echo_chamber
+
+  # --- Quality / content semantics ---
+  sentiment: sentiment
+  sentiment analysis: sentiment
+  emotion: emotion
+  emotions: emotion
+  topic: topic_modeling
+  topics: topic_modeling
+  topic modelling: topic_modeling
+  lda: topic_modeling
+  n-gram: ngram
+  ngrams: ngram
+  ngram: ngram
+  text classification: text_classification
+  text categorization: text_classification
+  toxicity: toxic_content
+  hate speech: toxic_content
+  nudity: unsafe_content
+  asmr: content_genre
+  dance: content_genre
+  gaming: content_genre
+  music: content_genre
+
+  # --- Metrics / evaluation ---
+  auc: auc
+  roc auc: auc
+  rmse: rmse
+  mae: mae
+  mape: mape
+  precision@k: precision_at_k
+  recall@k: recall_at_k
+  f1: f1
+  accuracy: accuracy
+  correlation: correlation
+
+  # --- Misc preprocessing variants ---
+  pre-processing: preprocess
+  pre processing: preprocess
+  post-processing: postprocess
+  post processing: postprocess
+  normalization: normalization
+  normalisation: normalization
+  de-noise: denoise
+  de noise: denoise
+  anonymisation: anonymization
+  anonymization: anonymization
+
+  # --- Ejaan UK/US umum ---
+  behaviour: behavior
+  behaviours: behavior
+  personalization: personalisation
+  personalise: personalize
+  personalised: personalized
+  optimisation: optimization
+  organisation: organization
+  analyse: analyze
+  analysing: analyzing
+  colour: color
+  colours: color
