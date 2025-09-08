@@ -1,9 +1,10 @@
 # 📊 Task_1_Reprocessing  
 **Bibliometric & Text-Mining Pipeline**  
 
-Nama: Chayun Fadila
-NRP: 6026242011
-Mata Kuliah: Pengolahan Data Multimedia
+
+👤 **Nama**  : Chayun Fadila  
+🆔 **NRP**   : 6026242011  
+📚 **Mata Kuliah** : Pengolahan Data Multimedia  
 
 ---
 
